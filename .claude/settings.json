@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "framework-version-checker": {
+      "command": "uvx",
+      "args": ["mcp-framework-version-checker"],
+      "env": {
+        "DEFAULT_REGISTRY": "npm",
+        "CHECK_LTS": "true",
+        "GITHUB_TOKEN": "${GITHUB_TOKEN}"
+      }
+    }
+  }
+}
